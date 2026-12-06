@@ -1,0 +1,1 @@
+# dec5-world-news-image
